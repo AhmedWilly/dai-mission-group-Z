@@ -1,0 +1,29 @@
+# Data & AI in Economics — Group Z
+# Realized-volatility forecasting (DAX / S&P 500 / FTSE 100)
+# Python 3.11 — pinned for reproducibility.
+
+# --- core scientific stack ---
+numpy==1.26.4
+pandas==2.2.1
+scipy==1.14.1
+matplotlib==3.10.0
+seaborn==0.13.2
+
+# --- data source ---
+yfinance==1.4.1
+
+# --- supervised / unsupervised / econometric models ---
+xgboost==3.2.0
+hmmlearn==0.3.3
+scikit-learn==1.3.0
+statsmodels==0.14.6
+arch==8.0.0
+
+# --- causal inference ---
+dowhy==0.13
+networkx==3.6.1
+
+# --- notebook execution ---
+ipykernel==6.29.3
+nbformat==5.10.4
+nbconvert==7.17.1
